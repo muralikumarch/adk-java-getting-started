@@ -11,8 +11,8 @@
     <properties>
         <adk.version>1.4.0</adk.version>
         <!-- Specify the version of Java you'll be using -->
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Increase payload size for messages containing heavy content -->
         <org.apache.tomcat.websocket.DEFAULT_BUFFER_SIZE>10485760</org.apache.tomcat.websocket.DEFAULT_BUFFER_SIZE>
@@ -33,6 +33,11 @@
             <artifactId>google-adk-dev</artifactId>
             <version>${adk.version}</version>
             <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>io.reactivex.rxjava3</groupId>
+            <artifactId>rxjava</artifactId>
+            <version>3.1.12</version>
         </dependency>
     </dependencies>
 </project>
